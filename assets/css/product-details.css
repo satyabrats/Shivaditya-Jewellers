@@ -1,0 +1,86 @@
+/*==================================
+        Product Details
+==================================*/
+.product-details{
+
+    padding:10px 0 50px;
+
+}
+
+.details-grid{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:25px;
+
+    align-items:center;
+
+}
+
+.details-image{
+
+    aspect-ratio:1/1;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+}
+
+.details-image img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+}
+/*==================================
+        Product Badge
+==================================*/
+
+.product-card{
+
+    position:relative;
+
+}
+
+.product-badge{
+
+    position:absolute;
+
+    top:15px;
+
+    left:15px;
+
+    background:#D4AF37;
+
+    color:#111;
+
+    padding:5px 12px;
+
+    border-radius:30px;
+
+    font-size:12px;
+
+    font-weight:600;
+
+    z-index:2;
+
+}
+/*==================================
+        Product Rating
+==================================*/
+
+.product-rating{
+
+    color:#D4AF37;
+
+    margin:10px 0;
+
+    font-size:14px;
+
+}

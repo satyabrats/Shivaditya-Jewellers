@@ -1,0 +1,627 @@
+/*==================================
+            Footer
+==================================*/
+
+.footer{
+
+    position: relative;
+
+    background:#0f0f0f;
+
+    color:#d8d8d8;
+
+    padding:55px 0 18px;
+
+    overflow:hidden;
+
+    border-top:1px solid rgba(212,175,55,.35);
+
+}
+
+.footer-top-glow{
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:2px;
+
+    background:linear-gradient(
+        90deg,
+        transparent,
+        #d4af37,
+        #f7e27a,
+        #d4af37,
+        transparent
+    );
+
+    animation:footerGlow 5s linear infinite;
+
+}
+
+@keyframes footerGlow{
+
+    from{
+
+        transform:translateX(-100%);
+
+    }
+
+    to{
+
+        transform:translateX(100%);
+
+    }
+
+}
+
+.footer::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background-image:
+
+    radial-gradient(#d4af37 1px,transparent 1px),
+
+    radial-gradient(#f7e27a 1px,transparent 1px);
+
+    background-size:120px 120px,170px 170px;
+
+    opacity:.08;
+
+    animation:sparkMove 30s linear infinite;
+
+    pointer-events:none;
+
+}
+
+@keyframes sparkMove{
+
+    from{
+
+        transform:translateY(0);
+
+    }
+
+    to{
+
+        transform:translateY(-120px);
+
+    }
+
+}
+
+.footer-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    1.4fr
+    1fr
+    1fr
+    1.2fr;
+
+    gap:40px;
+
+}
+
+.footer-column h3{
+
+    color:#d4af37;
+
+    font-size:17px;
+
+    margin-bottom:18px;
+
+    font-weight:600;
+
+}
+
+.footer-logo{
+
+    color:#d4af37;
+
+    font-size:25px;
+
+    font-family:"Playfair Display",serif;
+
+    margin-bottom:15px;
+
+}
+
+.footer-text{
+
+    font-size:13px;
+
+    line-height:1.8;
+
+    color:#bdbdbd;
+
+}
+
+.footer-column ul{
+
+    list-style:none;
+
+    padding:0;
+
+    margin:0;
+
+}
+
+.footer-column ul li{
+
+    margin-bottom:10px;
+
+}
+
+.footer-column ul li a{
+
+    color:#cfcfcf;
+
+    text-decoration:none;
+
+    font-size:13px;
+
+    transition:.35s;
+
+}
+
+.footer-column ul li a:hover{
+
+    color:#d4af37;
+
+    padding-left:8px;
+
+}
+
+.footer-contact li{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:10px;
+
+    font-size:13px;
+
+    line-height:1.7;
+
+}
+
+.footer-contact i{
+
+    color:#d4af37;
+
+    margin-top:3px;
+
+}
+
+.footer-social{
+
+    display:flex;
+
+    gap:12px;
+
+    margin-top:18px;
+
+}
+
+.footer-social a{
+
+    width:38px;
+
+    height:38px;
+
+    border:1px solid rgba(212,175,55,.35);
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-decoration:none;
+
+    color:#d4af37;
+
+    transition:.35s;
+
+}
+
+.footer-social a:hover{
+
+    background:#d4af37;
+
+    color:#111;
+
+    transform:translateY(-4px);
+
+    box-shadow:0 0 18px rgba(212,175,55,.45);
+
+}
+
+.footer-bottom{
+
+    margin-top:40px;
+
+    padding-top:18px;
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:12px;
+
+}
+
+.footer-bottom p{
+
+    margin:0;
+
+    font-size:12px;
+
+    color:#999;
+
+}
+
+.footer-bottom strong{
+
+    color:#d4af37;
+
+}
+
+#backToTop{
+
+    position:fixed;
+
+    right:22px;
+
+    bottom:22px;
+
+    width:48px;
+
+    height:48px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#d4af37;
+
+    color:#111;
+
+    cursor:pointer;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:18px;
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:.35s;
+
+    z-index:999;
+
+    box-shadow:0 0 18px rgba(212,175,55,.45);
+
+}
+
+#backToTop.show{
+
+    opacity:1;
+
+    visibility:visible;
+
+}
+
+#backToTop:hover{
+
+    transform:translateY(-5px);
+
+}
+
+@media(max-width:992px){
+
+.footer-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+gap:30px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.footer{
+
+padding:45px 0 15px;
+
+}
+
+.footer-grid{
+
+grid-template-columns:1fr;
+
+gap:25px;
+
+}
+
+.footer-bottom{
+
+justify-content:center;
+
+text-align:center;
+
+}
+
+.footer-logo{
+
+font-size:22px;
+
+}
+
+}
+/*==================================
+      Premium Footer Effects
+==================================*/
+
+/* Logo Gold Shine */
+
+.footer-logo{
+
+    position:relative;
+
+    display:inline-block;
+
+    overflow:hidden;
+
+}
+
+.footer-logo::after{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-180%;
+
+    width:60%;
+
+    height:100%;
+
+    background:linear-gradient(
+
+        120deg,
+
+        transparent,
+
+        rgba(255,255,255,.75),
+
+        transparent
+
+    );
+
+    transform:skewX(-25deg);
+
+    animation:logoShine 6s linear infinite;
+
+}
+
+@keyframes logoShine{
+
+    0%{
+
+        left:-180%;
+
+    }
+
+    100%{
+
+        left:220%;
+
+    }
+
+}
+
+/* Sparkle on Headings */
+
+.footer-column h3{
+
+    position:relative;
+
+    display:inline-block;
+
+}
+
+.footer-column h3::after{
+
+    content:"✦";
+
+    position:absolute;
+
+    top:-8px;
+
+    right:-18px;
+
+    font-size:11px;
+
+    color:#f7e27a;
+
+    animation:starBlink 2s ease-in-out infinite;
+
+}
+
+@keyframes starBlink{
+
+    0%,100%{
+
+        opacity:.25;
+
+        transform:scale(.8);
+
+    }
+
+    50%{
+
+        opacity:1;
+
+        transform:scale(1.25);
+
+    }
+
+}
+
+/* Social Pulse */
+
+.footer-social a{
+
+    position:relative;
+
+}
+
+.footer-social a::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:-4px;
+
+    border-radius:50%;
+
+    border:1px solid rgba(212,175,55,.4);
+
+    animation:pulseRing 2.8s infinite;
+
+}
+
+@keyframes pulseRing{
+
+    0%{
+
+        transform:scale(.9);
+
+        opacity:.8;
+
+    }
+
+    100%{
+
+        transform:scale(1.45);
+
+        opacity:0;
+
+    }
+
+}
+
+/* Bottom Line */
+
+.footer-bottom{
+
+    position:relative;
+
+}
+
+.footer-bottom::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-1px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:120px;
+
+    height:2px;
+
+    border-radius:30px;
+
+    background:linear-gradient(
+
+        90deg,
+
+        transparent,
+
+        #d4af37,
+
+        transparent
+
+    );
+
+}
+
+/* Hover Glow */
+
+.footer-column ul li a{
+
+    position:relative;
+
+}
+
+.footer-column ul li a::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-3px;
+
+    width:0;
+
+    height:1px;
+
+    background:#d4af37;
+
+    transition:.35s;
+
+}
+
+.footer-column ul li a:hover::before{
+
+    width:100%;
+
+}
+
+/* Luxury Selection */
+
+.footer ::selection{
+
+    background:#d4af37;
+
+    color:#111;
+
+}

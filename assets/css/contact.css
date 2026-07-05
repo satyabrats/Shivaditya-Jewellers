@@ -1,0 +1,1705 @@
+/*==================================
+        Contact Banner
+==================================*/
+
+.contact-banner{
+
+    position:relative;
+
+    min-height:360px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    overflow:hidden;
+
+    background:
+    linear-gradient(rgba(8,8,8,.72),rgba(8,8,8,.72)),
+    url("images/contact/contact-banner.jpg")
+    center/cover fixed;
+
+}
+
+.contact-banner::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+    radial-gradient(circle at 18% 25%,rgba(212,175,55,.18),transparent 30%),
+
+    radial-gradient(circle at 82% 70%,rgba(212,175,55,.15),transparent 30%);
+
+}
+
+.contact-banner::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background-image:
+
+    radial-gradient(#d4af37 1px,transparent 1px),
+
+    radial-gradient(#fff6c8 1px,transparent 1px);
+
+    background-size:140px 140px,190px 190px;
+
+    opacity:.12;
+
+    animation:contactSpark 28s linear infinite;
+
+}
+
+@keyframes contactSpark{
+
+    from{
+
+        transform:translateY(0);
+
+    }
+
+    to{
+
+        transform:translateY(-120px);
+
+    }
+
+}
+
+.contact-banner-content{
+
+    position:relative;
+
+    z-index:2;
+
+    max-width:700px;
+
+    padding:20px;
+
+}
+
+.contact-banner h1{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:52px;
+
+    color:#fff;
+
+    margin-bottom:18px;
+
+    letter-spacing:1px;
+    
+
+}
+
+.contact-banner p{
+
+    color:#ececec;
+
+    font-size:16px;
+
+    line-height:1.9;
+
+    max-width:600px;
+
+    margin:auto;
+
+}
+
+/*==================================
+        Contact Cards
+==================================*/
+
+.contact-info{
+
+    position:relative;
+
+    padding:80px 0;
+
+    background:#fafafa;
+
+    overflow:hidden;
+
+}
+
+.contact-info::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+    radial-gradient(circle at 15% 25%,rgba(212,175,55,.08),transparent 30%),
+
+    radial-gradient(circle at 85% 75%,rgba(212,175,55,.08),transparent 30%);
+
+}
+
+.contact-grid{
+
+    position:relative;
+
+    z-index:2;
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+}
+
+.contact-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:rgba(255,255,255,.75);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(212,175,55,.15);
+
+    border-radius:20px;
+
+    padding:35px 25px;
+
+    text-align:center;
+
+    transition:.45s;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.06);
+
+}
+
+.contact-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-150%;
+
+    width:60%;
+
+    height:100%;
+
+    background:linear-gradient(
+
+        120deg,
+
+        transparent,
+
+        rgba(255,255,255,.7),
+
+        transparent
+
+    );
+
+    transform:skewX(-25deg);
+
+    transition:.8s;
+
+}
+
+.contact-card:hover::before{
+
+    left:180%;
+
+}
+
+.contact-card:hover{
+
+    transform:translateY(-10px);
+
+    border-color:#d4af37;
+
+    box-shadow:
+
+    0 20px 45px rgba(0,0,0,.12),
+
+    0 0 20px rgba(212,175,55,.18);
+
+}
+
+.contact-card i{
+
+    width:78px;
+
+    height:78px;
+
+    margin:auto auto 20px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:
+
+    linear-gradient(
+
+        135deg,
+
+        #f7df77,
+
+        #d4af37,
+
+        #b8860b
+
+    );
+
+    color:#111;
+
+    font-size:28px;
+
+    transition:.45s;
+
+    box-shadow:0 0 18px rgba(212,175,55,.35);
+
+}
+
+.contact-card:hover i{
+
+    transform:rotateY(180deg) scale(1.08);
+
+}
+
+.contact-card h3{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:24px;
+
+    color:#222;
+
+    margin-bottom:15px;
+
+}
+
+.contact-card p,
+
+.contact-card a{
+
+    color:#666;
+
+    text-decoration:none;
+
+    font-size:15px;
+
+    line-height:1.8;
+
+    transition:.35s;
+
+}
+
+.contact-card a:hover{
+
+    color:#d4af37;
+
+}
+
+/*==================================
+        Responsive
+==================================*/
+
+@media(max-width:992px){
+
+.contact-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.contact-banner{
+
+min-height:300px;
+
+background-attachment:scroll;
+
+}
+
+.contact-banner h1{
+
+font-size:38px;
+
+}
+
+.contact-banner p{
+
+font-size:15px;
+
+}
+
+.contact-info{
+
+padding:65px 0;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.contact-grid{
+
+grid-template-columns:1fr;
+
+gap:20px;
+
+}
+
+.contact-banner{
+
+min-height:260px;
+
+}
+
+.contact-banner h1{
+
+font-size:30px;
+
+}
+
+.contact-banner p{
+
+font-size:14px;
+
+}
+
+.contact-card{
+
+padding:28px 20px;
+
+}
+
+.contact-card h3{
+
+font-size:22px;
+
+}
+
+.contact-card p,
+
+.contact-card a{
+
+font-size:14px;
+
+}
+
+.contact-card i{
+
+width:68px;
+
+height:68px;
+
+font-size:24px;
+
+}
+
+}
+/*==================================
+        Contact Form Section
+==================================*/
+
+.contact-form-section{
+
+    position:relative;
+
+    padding:80px 0;
+
+    background:#111;
+
+    overflow:hidden;
+
+}
+
+.contact-form-section::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+    radial-gradient(circle at 18% 20%,rgba(212,175,55,.08),transparent 30%),
+
+    radial-gradient(circle at 85% 80%,rgba(212,175,55,.08),transparent 30%);
+
+}
+
+.contact-form-section::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background-image:
+
+    radial-gradient(#d4af37 1px,transparent 1px),
+
+    radial-gradient(#fff6cf 1px,transparent 1px);
+
+    background-size:170px 170px,220px 220px;
+
+    opacity:.08;
+
+    animation:formSpark 30s linear infinite;
+
+}
+
+@keyframes formSpark{
+
+    from{
+
+        transform:translateY(0);
+
+    }
+
+    to{
+
+        transform:translateY(-140px);
+
+    }
+
+}
+
+.contact-wrapper{
+
+    position:relative;
+
+    z-index:2;
+
+    display:grid;
+
+    grid-template-columns:1.3fr .9fr;
+
+    gap:30px;
+
+}
+
+/*==================================
+        Form Card
+==================================*/
+
+.contact-form{
+
+    background:rgba(255,255,255,.06);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(212,175,55,.18);
+
+    border-radius:22px;
+
+    padding:35px;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.25);
+
+}
+
+.contact-form .section-heading{
+
+    margin-bottom:25px;
+
+}
+
+.contact-form .section-heading h2{
+
+    color:#fff;
+
+    font-family:"Playfair Display",serif;
+
+    font-size:36px;
+
+}
+
+.contact-form .section-heading p{
+
+    color:#cfcfcf;
+
+    font-size:15px;
+
+}
+
+/*==================================
+        Inputs
+==================================*/
+
+.contact-form input,
+
+.contact-form select,
+
+.contact-form textarea{
+
+    width:100%;
+
+    background:rgba(255,255,255,.05);
+
+    color:#fff;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:14px;
+
+    padding:15px 18px;
+
+    outline:none;
+
+    margin-bottom:18px;
+
+    transition:.35s;
+
+    font-size:15px;
+
+}
+
+.contact-form input::placeholder,
+
+.contact-form textarea::placeholder{
+
+    color:#bbb;
+
+}
+
+.contact-form select{
+
+    color:#ddd;
+
+}
+
+.contact-form option{
+
+    color:#222;
+
+}
+
+.contact-form textarea{
+
+    min-height:160px;
+
+    resize:none;
+
+}
+
+.contact-form input:focus,
+
+.contact-form select:focus,
+
+.contact-form textarea:focus{
+
+    border-color:#d4af37;
+
+    box-shadow:
+
+    0 0 0 3px rgba(212,175,55,.12),
+
+    0 0 20px rgba(212,175,55,.18);
+
+}
+
+/*==================================
+        Submit Button
+==================================*/
+
+.contact-form .btn-gold{
+
+    width:100%;
+
+    height:54px;
+
+    font-size:15px;
+
+    border-radius:14px;
+
+}
+
+/*==================================
+        Quick Contact
+==================================*/
+
+.quick-contact{
+
+    background:rgba(255,255,255,.06);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(212,175,55,.18);
+
+    border-radius:22px;
+
+    padding:35px;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.25);
+
+}
+
+.quick-contact h3{
+
+    color:#fff;
+
+    font-family:"Playfair Display",serif;
+
+    font-size:30px;
+
+    margin-bottom:12px;
+
+}
+
+.quick-contact p{
+
+    color:#cfcfcf;
+
+    margin-bottom:25px;
+
+    line-height:1.8;
+
+}
+
+/*==================================
+        Social Grid
+==================================*/
+
+.social-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:16px;
+
+}
+
+.social-box{
+
+    position:relative;
+
+    overflow:hidden;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
+
+    min-height:70px;
+
+    border-radius:16px;
+
+    text-decoration:none;
+
+    color:#fff;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(212,175,55,.15);
+
+    transition:.4s;
+
+}
+
+.social-box::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-150%;
+
+    width:60%;
+
+    height:100%;
+
+    background:
+
+    linear-gradient(
+
+        120deg,
+
+        transparent,
+
+        rgba(255,255,255,.25),
+
+        transparent
+
+    );
+
+    transform:skewX(-25deg);
+
+}
+
+.social-box:hover::before{
+
+    animation:socialShine .8s linear;
+
+}
+
+@keyframes socialShine{
+
+    to{
+
+        left:220%;
+
+    }
+
+}
+
+.social-box:hover{
+
+    transform:translateY(-6px);
+
+    border-color:#d4af37;
+
+    box-shadow:
+
+    0 15px 35px rgba(0,0,0,.25),
+
+    0 0 18px rgba(212,175,55,.18);
+
+}
+
+.social-box i{
+
+    color:#d4af37;
+
+    font-size:22px;
+
+}
+
+.social-box span{
+
+    font-weight:600;
+
+    font-size:15px;
+
+}
+
+.whatsapp:hover{
+
+    background:#25D366;
+
+    color:#fff;
+
+}
+
+.whatsapp:hover i{
+
+    color:#fff;
+
+}
+
+.instagram:hover{
+
+    background:#E4405F;
+
+}
+
+.instagram:hover i{
+
+    color:#fff;
+
+}
+
+.facebook:hover{
+
+    background:#1877F2;
+
+}
+
+.facebook:hover i{
+
+    color:#fff;
+
+}
+
+/*==================================
+        Responsive
+==================================*/
+
+@media(max-width:992px){
+
+.contact-wrapper{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.contact-form-section{
+
+padding:65px 0;
+
+}
+
+.contact-form,
+
+.quick-contact{
+
+padding:28px 22px;
+
+}
+
+.contact-form .section-heading h2{
+
+font-size:30px;
+
+}
+
+.quick-contact h3{
+
+font-size:26px;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.social-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.contact-form input,
+
+.contact-form select,
+
+.contact-form textarea{
+
+font-size:14px;
+
+padding:14px 16px;
+
+}
+
+.contact-form .btn-gold{
+
+height:50px;
+
+}
+
+.social-box{
+
+min-height:60px;
+
+}
+
+}
+/*==================================
+        Contact Extra
+==================================*/
+
+.contact-extra{
+
+    padding:80px 0;
+
+    background:#fafafa;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.contact-extra::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+    radial-gradient(circle at 15% 20%,rgba(212,175,55,.08),transparent 30%),
+
+    radial-gradient(circle at 85% 80%,rgba(212,175,55,.08),transparent 30%);
+
+    pointer-events:none;
+
+}
+
+.extra-grid{
+
+    display:grid;
+
+    grid-template-columns:1.5fr .9fr;
+
+    gap:30px;
+
+    margin-bottom:60px;
+
+}
+
+/*==================================
+        Google Map
+==================================*/
+
+.map-card{
+
+    background:#fff;
+
+    border-radius:22px;
+
+    overflow:hidden;
+
+    border:1px solid rgba(212,175,55,.18);
+
+    box-shadow:0 18px 40px rgba(0,0,0,.08);
+
+    transition:.4s;
+
+}
+
+.map-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 22px 45px rgba(0,0,0,.12);
+
+}
+
+.map-card h2{
+
+    font-family:"Playfair Display",serif;
+
+    padding:22px 25px;
+
+    margin:0;
+
+    color:#222;
+
+    border-bottom:1px solid #eee;
+
+}
+
+.map-card iframe{
+
+    width:100%;
+
+    height:380px;
+
+    border:none;
+
+}
+
+/*==================================
+        Business Hours
+==================================*/
+
+.hours-card{
+
+    background:#111;
+
+    color:#fff;
+
+    border-radius:22px;
+
+    padding:30px;
+
+    border:1px solid rgba(212,175,55,.25);
+
+    box-shadow:0 20px 45px rgba(0,0,0,.25);
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.hours-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-80px;
+
+    right:-80px;
+
+    width:180px;
+
+    height:180px;
+
+    border-radius:50%;
+
+    background:rgba(212,175,55,.08);
+
+}
+
+.hours-card h2{
+
+    font-family:"Playfair Display",serif;
+
+    margin-bottom:25px;
+
+    color:#d4af37;
+
+}
+
+.hours-card ul{
+
+    list-style:none;
+
+    padding:0;
+
+    margin:0;
+
+}
+
+.hours-card li{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:15px 0;
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+    font-size:14px;
+
+}
+
+.hours-card li:last-child{
+
+    border:none;
+
+}
+
+.hours-card strong{
+
+    color:#d4af37;
+
+}
+
+/*==================================
+        FAQ
+==================================*/
+
+.faq-section{
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+.faq-section h2{
+
+    text-align:center;
+
+    font-family:"Playfair Display",serif;
+
+    font-size:40px;
+
+    margin-bottom:35px;
+
+    color:#222;
+
+}
+
+.faq-item{
+
+    background:#fff;
+
+    border-radius:16px;
+
+    margin-bottom:18px;
+
+    overflow:hidden;
+
+    border:1px solid rgba(212,175,55,.15);
+
+    box-shadow:0 10px 25px rgba(0,0,0,.05);
+
+}
+
+.faq-question{
+
+    width:100%;
+
+    padding:22px 25px;
+
+    border:none;
+
+    background:#fff;
+
+    cursor:pointer;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.faq-question::after{
+
+    content:"+";
+
+    font-size:24px;
+
+    color:#d4af37;
+
+}
+
+.faq-item.active .faq-question{
+
+    background:#d4af37;
+
+    color:#111;
+
+}
+
+.faq-item.active .faq-question::after{
+
+    content:"−";
+
+    color:#111;
+
+}
+
+.faq-answer{
+
+    max-height:0;
+
+    overflow:hidden;
+
+    transition:max-height .35s ease;
+
+}
+
+.faq-answer p{
+
+    padding:22px 25px;
+
+    color:#666;
+
+    line-height:1.8;
+
+    margin:0;
+
+}
+
+/*==================================
+        Responsive
+==================================*/
+
+@media(max-width:992px){
+
+.extra-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.contact-extra{
+
+padding:65px 0;
+
+}
+
+.map-card iframe{
+
+height:300px;
+
+}
+
+.hours-card{
+
+padding:25px;
+
+}
+
+.faq-section h2{
+
+font-size:32px;
+
+}
+
+.faq-question{
+
+font-size:15px;
+
+padding:18px;
+
+}
+
+.faq-answer p{
+
+padding:18px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.map-card h2,
+
+.hours-card h2{
+
+font-size:24px;
+
+}
+
+.hours-card li{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+gap:5px;
+
+}
+
+.faq-section h2{
+
+font-size:28px;
+
+}
+
+}
+
+/*==================================
+        Contact Extra
+==================================*/
+
+.contact-extra{
+
+    padding:80px 0;
+
+    background:#fafafa;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.contact-extra::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+    radial-gradient(circle at 15% 20%,rgba(212,175,55,.08),transparent 30%),
+
+    radial-gradient(circle at 85% 80%,rgba(212,175,55,.08),transparent 30%);
+
+    pointer-events:none;
+
+}
+
+.extra-grid{
+
+    display:grid;
+
+    grid-template-columns:1.5fr .9fr;
+
+    gap:30px;
+
+    margin-bottom:60px;
+
+}
+
+/*==================================
+        Google Map
+==================================*/
+
+.map-card{
+
+    background:#fff;
+
+    border-radius:22px;
+
+    overflow:hidden;
+
+    border:1px solid rgba(212,175,55,.18);
+
+    box-shadow:0 18px 40px rgba(0,0,0,.08);
+
+    transition:.4s;
+
+}
+
+.map-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 22px 45px rgba(0,0,0,.12);
+
+}
+
+.map-card h2{
+
+    font-family:"Playfair Display",serif;
+
+    padding:22px 25px;
+
+    margin:0;
+
+    color:#222;
+
+    border-bottom:1px solid #eee;
+
+}
+
+.map-card iframe{
+
+    width:100%;
+
+    height:380px;
+
+    border:none;
+
+}
+
+/*==================================
+        Business Hours
+==================================*/
+
+.hours-card{
+
+    background:#111;
+
+    color:#fff;
+
+    border-radius:22px;
+
+    padding:30px;
+
+    border:1px solid rgba(212,175,55,.25);
+
+    box-shadow:0 20px 45px rgba(0,0,0,.25);
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.hours-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-80px;
+
+    right:-80px;
+
+    width:180px;
+
+    height:180px;
+
+    border-radius:50%;
+
+    background:rgba(212,175,55,.08);
+
+}
+
+.hours-card h2{
+
+    font-family:"Playfair Display",serif;
+
+    margin-bottom:25px;
+
+    color:#d4af37;
+
+}
+
+.hours-card ul{
+
+    list-style:none;
+
+    padding:0;
+
+    margin:0;
+
+}
+
+.hours-card li{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:15px 0;
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+    font-size:14px;
+
+}
+
+.hours-card li:last-child{
+
+    border:none;
+
+}
+
+.hours-card strong{
+
+    color:#d4af37;
+
+}
+
+/*==================================
+        FAQ
+==================================*/
+
+.faq-section{
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+.faq-section h2{
+
+    text-align:center;
+
+    font-family:"Playfair Display",serif;
+
+    font-size:40px;
+
+    margin-bottom:35px;
+
+    color:#222;
+
+}
+
+.faq-item{
+
+    background:#fff;
+
+    border-radius:16px;
+
+    margin-bottom:18px;
+
+    overflow:hidden;
+
+    border:1px solid rgba(212,175,55,.15);
+
+    box-shadow:0 10px 25px rgba(0,0,0,.05);
+
+}
+
+.faq-question{
+
+    width:100%;
+
+    padding:22px 25px;
+
+    border:none;
+
+    background:#fff;
+
+    cursor:pointer;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.faq-question::after{
+
+    content:"+";
+
+    font-size:24px;
+
+    color:#d4af37;
+
+}
+
+.faq-item.active .faq-question{
+
+    background:#d4af37;
+
+    color:#111;
+
+}
+
+.faq-item.active .faq-question::after{
+
+    content:"−";
+
+    color:#111;
+
+}
+
+.faq-answer{
+
+    max-height:0;
+
+    overflow:hidden;
+
+    transition:max-height .35s ease;
+
+}
+
+.faq-answer p{
+
+    padding:22px 25px;
+
+    color:#666;
+
+    line-height:1.8;
+
+    margin:0;
+
+}
+
+/*==================================
+        Responsive
+==================================*/
+
+@media(max-width:992px){
+
+.extra-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.contact-extra{
+
+padding:65px 0;
+
+}
+
+.map-card iframe{
+
+height:300px;
+
+}
+
+.hours-card{
+
+padding:25px;
+
+}
+
+.faq-section h2{
+
+font-size:32px;
+
+}
+
+.faq-question{
+
+font-size:15px;
+
+padding:18px;
+
+}
+
+.faq-answer p{
+
+padding:18px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.map-card h2,
+
+.hours-card h2{
+
+font-size:24px;
+
+}
+
+.hours-card li{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+gap:5px;
+
+}
+
+.faq-section h2{
+
+font-size:28px;
+
+}
+
+}

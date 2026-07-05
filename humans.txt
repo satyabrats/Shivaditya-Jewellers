@@ -1,0 +1,25 @@
+/* TEAM */
+
+Developer : Er.Satyabrat Singh
+
+Website : Shivaditya Jewellers
+
+Technology :
+
+HTML5
+
+CSS3
+
+JavaScript
+
+Bootstrap
+
+Font Awesome
+
+Swiper JS
+
+OpenAI ChatGPT
+
+Location :
+
+Gorakhpur, Uttar Pradesh, India

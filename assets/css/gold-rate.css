@@ -1,0 +1,1232 @@
+/*==================================================
+        GOLD RATE HERO
+==================================================*/
+
+.gold-rate-hero{
+    position: relative;
+    padding:140px 0 90px;
+    overflow:hidden;
+    background:
+        linear-gradient(rgba(10,10,10,.90),rgba(10,10,10,.92)),
+        url("../images/gold-rate-bg.jpg") center/cover no-repeat;
+}
+
+.gold-rate-hero::before{
+    content:"";
+    position:absolute;
+    width:450px;
+    height:450px;
+    border-radius:50%;
+    background:rgba(212,175,55,.08);
+    top:-150px;
+    left:-120px;
+    filter:blur(25px);
+}
+
+.gold-rate-hero::after{
+    content:"";
+    position:absolute;
+    width:350px;
+    height:350px;
+    border-radius:50%;
+    background:rgba(212,175,55,.05);
+    bottom:-120px;
+    right:-80px;
+    filter:blur(20px);
+}
+
+.gold-rate-hero .hero-content{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    align-items:center;
+    gap:70px;
+    position:relative;
+    z-index:2;
+}
+
+.hero-badge{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    padding:10px 20px;
+    background:rgba(212,175,55,.12);
+    border:1px solid rgba(212,175,55,.25);
+    color:#D4AF37;
+    border-radius:50px;
+    font-size:14px;
+    font-weight:600;
+    margin-bottom:25px;
+    backdrop-filter:blur(10px);
+}
+
+.hero-text h1{
+    color:#fff;
+    font-size:58px;
+    line-height:1.15;
+    margin-bottom:25px;
+    font-family:"Playfair Display",serif;
+}
+
+.hero-text p{
+    color:#d7d7d7;
+    font-size:17px;
+    line-height:1.9;
+    margin-bottom:35px;
+}
+
+.hero-features{
+    display:grid;
+    gap:18px;
+    margin-bottom:40px;
+}
+
+.hero-features .feature{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    color:#f5f5f5;
+}
+
+.hero-features i{
+    color:#D4AF37;
+    font-size:18px;
+}
+
+.hero-buttons{
+    display:flex;
+    flex-wrap:wrap;
+    gap:18px;
+}
+
+.hero-buttons .btn{
+    min-width:180px;
+    text-align:center;
+}
+
+/*==================================================
+            HERO IMAGE
+==================================================*/
+
+.hero-image{
+    position:relative;
+    display:flex;
+    justify-content:center;
+}
+
+.hero-image img{
+    width:100%;
+    max-width:520px;
+    animation:floatImage 5s ease-in-out infinite;
+    filter:drop-shadow(0 30px 60px rgba(0,0,0,.45));
+}
+
+/* Floating Card */
+
+.floating-card{
+    position:absolute;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.12);
+    border-radius:18px;
+    padding:16px 20px;
+    color:#fff;
+    min-width:180px;
+    box-shadow:0 15px 35px rgba(0,0,0,.25);
+}
+
+.floating-card h5{
+    margin:0;
+    color:#D4AF37;
+    font-size:15px;
+}
+
+.floating-card strong{
+    display:block;
+    margin-top:8px;
+    font-size:24px;
+}
+
+.card-top-right{
+    top:30px;
+    right:-30px;
+}
+
+.card-bottom-left{
+    left:-30px;
+    bottom:40px;
+}
+
+/*==================================================
+            LIVE RATE TICKER
+==================================================*/
+
+.live-rate-ticker{
+    background:#111;
+    border-top:1px solid rgba(212,175,55,.15);
+    border-bottom:1px solid rgba(212,175,55,.15);
+    overflow:hidden;
+}
+
+.ticker-track{
+    display:flex;
+    align-items:center;
+    gap:60px;
+    white-space:nowrap;
+    padding:16px 0;
+    animation:tickerMove 28s linear infinite;
+}
+
+.ticker-track span{
+    color:#fff;
+    font-size:15px;
+    font-weight:500;
+}
+
+.ticker-track strong{
+    color:#D4AF37;
+    margin-left:6px;
+    font-weight:700;
+}
+
+/*==================================================
+            ANIMATION
+==================================================*/
+
+@keyframes floatImage{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-18px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+
+}
+
+@keyframes tickerMove{
+
+    from{
+        transform:translateX(100%);
+    }
+
+    to{
+        transform:translateX(-100%);
+    }
+
+}
+
+/*==================================================
+            RESPONSIVE
+==================================================*/
+
+@media(max-width:992px){
+
+    .gold-rate-hero{
+        padding:120px 0 70px;
+    }
+
+    .gold-rate-hero .hero-content{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+
+    .hero-features{
+        justify-content:center;
+    }
+
+    .hero-features .feature{
+        justify-content:center;
+    }
+
+    .hero-buttons{
+        justify-content:center;
+    }
+
+    .hero-text h1{
+        font-size:46px;
+    }
+
+    .hero-image{
+        margin-top:20px;
+    }
+
+    .card-top-right,
+    .card-bottom-left{
+        display:none;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .gold-rate-hero{
+        padding:110px 0 60px;
+    }
+
+    .hero-text h1{
+        font-size:36px;
+    }
+
+    .hero-text p{
+        font-size:15px;
+    }
+
+    .hero-buttons{
+        flex-direction:column;
+    }
+
+    .hero-buttons .btn{
+        width:100%;
+    }
+
+    .ticker-track{
+        gap:35px;
+        animation-duration:20s;
+    }
+
+}
+
+@media(max-width:576px){
+
+    .hero-badge{
+        font-size:13px;
+    }
+
+    .hero-text h1{
+        font-size:30px;
+    }
+
+    .hero-image img{
+        max-width:320px;
+    }
+
+}
+/*==================================================
+                TODAY'S RATE CARDS
+==================================================*/
+
+.today-rates{
+    padding:100px 0;
+    background:#f8f8f8;
+}
+
+.rate-cards{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+    margin-top:60px;
+}
+
+.rate-card{
+    position:relative;
+    background:#fff;
+    border-radius:22px;
+    padding:30px;
+    overflow:hidden;
+    transition:.4s ease;
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+    border:1px solid rgba(212,175,55,.15);
+}
+
+.rate-card::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:4px;
+    background:linear-gradient(90deg,#D4AF37,#f5d46b);
+}
+
+.rate-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 25px 50px rgba(0,0,0,.15);
+}
+
+.card-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.metal-icon{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    background:#D4AF37;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#111;
+    font-size:24px;
+}
+
+.metal-icon.silver{
+    background:#d9d9d9;
+    color:#222;
+}
+
+.market-status{
+    display:flex;
+    align-items:center;
+    gap:6px;
+    font-size:14px;
+    font-weight:600;
+}
+
+.market-status.positive{
+    color:#16a34a;
+}
+
+.market-status.negative{
+    color:#dc2626;
+}
+
+.rate-card h3{
+    font-size:20px;
+    color:#333;
+    margin-bottom:15px;
+    font-family:"Playfair Display",serif;
+}
+
+.rate-card h2{
+    font-size:36px;
+    color:#D4AF37;
+    margin-bottom:10px;
+    font-weight:700;
+}
+
+.rate-card p{
+    color:#777;
+    margin-bottom:25px;
+}
+
+.card-footer{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding-top:20px;
+    border-top:1px solid #eee;
+    font-size:15px;
+}
+
+.card-footer span{
+    color:#777;
+}
+
+.card-footer strong{
+    color:#111;
+}
+
+.premium-badge{
+    position:absolute;
+    top:18px;
+    right:-38px;
+    width:150px;
+    text-align:center;
+    background:#D4AF37;
+    color:#111;
+    font-size:12px;
+    font-weight:700;
+    padding:8px 0;
+    transform:rotate(45deg);
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+/*=========================
+        Responsive
+=========================*/
+
+@media(max-width:1200px){
+
+    .rate-cards{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+@media(max-width:768px){
+
+    .today-rates{
+        padding:70px 0;
+    }
+
+    .rate-cards{
+        grid-template-columns:1fr;
+        gap:20px;
+    }
+
+    .rate-card{
+        padding:25px;
+    }
+
+    .rate-card h2{
+        font-size:30px;
+    }
+
+}
+
+@media(max-width:576px){
+
+    .card-top{
+        margin-bottom:20px;
+    }
+
+    .metal-icon{
+        width:50px;
+        height:50px;
+        font-size:20px;
+    }
+
+    .rate-card h3{
+        font-size:18px;
+    }
+
+    .rate-card h2{
+        font-size:28px;
+    }
+
+}
+/*==================================================
+                RATE TABLE SECTION
+==================================================*/
+
+.rate-table-section{
+    padding:100px 0;
+    background:#ffffff;
+}
+
+/*=========================
+        Tabs
+=========================*/
+
+.rate-tabs{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:15px;
+    margin:50px 0 40px;
+    flex-wrap:wrap;
+}
+
+.tab-btn{
+    border:none;
+    outline:none;
+    cursor:pointer;
+    padding:14px 28px;
+    border-radius:50px;
+    background:#f4f4f4;
+    color:#555;
+    font-size:15px;
+    font-weight:600;
+    transition:.35s ease;
+}
+
+.tab-btn:hover{
+    background:#D4AF37;
+    color:#111;
+}
+
+.tab-btn.active{
+    background:#D4AF37;
+    color:#111;
+    box-shadow:0 10px 25px rgba(212,175,55,.30);
+}
+
+/*=========================
+      Table Wrapper
+=========================*/
+
+.table-wrapper{
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    border:1px solid rgba(212,175,55,.15);
+    box-shadow:0 20px 45px rgba(0,0,0,.08);
+    margin-bottom:35px;
+}
+
+.rate-table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+/*=========================
+        Table Head
+=========================*/
+
+.rate-table thead{
+    background:#111;
+}
+
+.rate-table thead th{
+    color:#fff;
+    padding:20px;
+    text-align:center;
+    font-size:16px;
+    font-weight:600;
+    letter-spacing:.5px;
+}
+
+/*=========================
+        Table Body
+=========================*/
+
+.rate-table tbody tr{
+    transition:.30s ease;
+}
+
+.rate-table tbody tr:nth-child(even){
+    background:#fafafa;
+}
+
+.rate-table tbody tr:hover{
+    background:#fff8e6;
+}
+
+.rate-table td{
+    padding:18px 20px;
+    text-align:center;
+    font-size:15px;
+    color:#444;
+    border-bottom:1px solid #eeeeee;
+}
+
+.rate-table td:first-child{
+    font-weight:700;
+    color:#111;
+}
+
+.rate-table td:last-child{
+    color:#D4AF37;
+    font-weight:700;
+}
+
+/*=========================
+      Update Footer
+=========================*/
+
+.table-footer{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:20px;
+    margin-top:30px;
+    flex-wrap:wrap;
+}
+
+.update-info{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    color:#666;
+    font-size:15px;
+}
+
+.update-info i{
+    color:#D4AF37;
+    font-size:18px;
+}
+
+.download-btn{
+    border:none;
+    cursor:pointer;
+    padding:14px 24px;
+    border-radius:50px;
+    background:#111;
+    color:#fff;
+    font-size:15px;
+    font-weight:600;
+    transition:.35s ease;
+}
+
+.download-btn:hover{
+    background:#D4AF37;
+    color:#111;
+}
+
+/*=========================
+      Hidden Tab
+=========================*/
+
+.tab-content{
+    display:none;
+}
+
+.tab-content.active{
+    display:block;
+    animation:fadeTable .45s ease;
+}
+
+/*=========================
+        Animation
+=========================*/
+
+@keyframes fadeTable{
+
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/*=========================
+      Responsive
+=========================*/
+
+@media(max-width:992px){
+
+    .table-wrapper{
+        overflow-x:auto;
+    }
+
+    .rate-table{
+        min-width:700px;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .rate-table-section{
+        padding:70px 0;
+    }
+
+    .table-footer{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .download-btn{
+        width:100%;
+        text-align:center;
+    }
+
+}
+
+@media(max-width:576px){
+
+    .tab-btn{
+        width:100%;
+    }
+
+    .update-info{
+        font-size:14px;
+    }
+
+}
+/*==================================================
+                PRICE CALCULATOR
+==================================================*/
+
+.price-calculator{
+    padding:100px 0;
+    background:#f8f8f8;
+}
+
+.calculator-wrapper{
+    display:grid;
+    grid-template-columns:1fr 420px;
+    gap:40px;
+    align-items:start;
+    margin-top:60px;
+}
+
+/*=========================
+      Calculator Card
+=========================*/
+
+.calculator-card{
+    background:#fff;
+    border-radius:24px;
+    padding:35px;
+    border:1px solid rgba(212,175,55,.15);
+    box-shadow:0 20px 45px rgba(0,0,0,.08);
+}
+
+.form-group{
+    margin-bottom:25px;
+}
+
+.form-group label{
+    display:block;
+    margin-bottom:10px;
+    color:#222;
+    font-size:15px;
+    font-weight:600;
+}
+
+.form-group input,
+.form-group select{
+    width:100%;
+    height:55px;
+    padding:0 18px;
+    border:1px solid #ddd;
+    border-radius:12px;
+    outline:none;
+    background:#fff;
+    font-size:15px;
+    transition:.35s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus{
+    border-color:#D4AF37;
+    box-shadow:0 0 0 4px rgba(212,175,55,.12);
+}
+
+#calculateBtn{
+    width:100%;
+    height:56px;
+    border:none;
+    border-radius:50px;
+    cursor:pointer;
+    background:#D4AF37;
+    color:#111;
+    font-size:16px;
+    font-weight:700;
+    transition:.35s ease;
+}
+
+#calculateBtn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 18px 35px rgba(212,175,55,.35);
+}
+
+/*=========================
+        Result Card
+=========================*/
+
+.result-card{
+    background:#111;
+    color:#fff;
+    border-radius:24px;
+    padding:35px;
+    position:sticky;
+    top:110px;
+    overflow:hidden;
+}
+
+.result-card::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:4px;
+    background:#D4AF37;
+}
+
+.result-card h3{
+    margin-bottom:30px;
+    font-family:"Playfair Display",serif;
+    font-size:28px;
+    color:#D4AF37;
+}
+
+.result-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 0;
+    border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.result-item span{
+    color:#d8d8d8;
+}
+
+.result-item strong{
+    color:#fff;
+    font-weight:700;
+}
+
+.result-card hr{
+    border:none;
+    border-top:1px solid rgba(255,255,255,.12);
+    margin:25px 0;
+}
+
+.result-total{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.result-total span{
+    color:#D4AF37;
+    font-size:18px;
+    font-weight:600;
+}
+
+.result-total h2{
+    color:#fff;
+    font-size:34px;
+    margin:0;
+}
+
+.calculator-note{
+    margin-top:25px;
+    color:#bdbdbd;
+    font-size:13px;
+    line-height:1.8;
+}
+
+/*=========================
+        Responsive
+=========================*/
+
+@media(max-width:992px){
+
+    .calculator-wrapper{
+        grid-template-columns:1fr;
+    }
+
+    .result-card{
+        position:static;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .price-calculator{
+        padding:70px 0;
+    }
+
+    .calculator-card,
+    .result-card{
+        padding:25px;
+    }
+
+    .result-total h2{
+        font-size:28px;
+    }
+
+}
+
+@media(max-width:576px){
+
+    .result-item{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:8px;
+    }
+
+    .result-total{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:10px;
+    }
+
+}
+/*==================================================
+            MARKET INSIGHTS
+==================================================*/
+
+.market-insights{
+    padding:100px 0;
+    background:#fff;
+}
+
+.market-grid{
+    display:grid;
+    grid-template-columns:1fr 1.2fr;
+    gap:35px;
+    margin-top:60px;
+}
+
+.market-card,
+.investment-card{
+    background:#fff;
+    border-radius:24px;
+    padding:35px;
+    border:1px solid rgba(212,175,55,.15);
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+    transition:.35s ease;
+}
+
+.market-card:hover,
+.investment-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 25px 50px rgba(0,0,0,.12);
+}
+
+.market-icon{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    background:#D4AF37;
+    color:#111;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:28px;
+    margin-bottom:25px;
+}
+
+.market-card h3,
+.investment-card h3{
+    font-family:"Playfair Display",serif;
+    margin-bottom:30px;
+    font-size:30px;
+}
+
+.market-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:16px 0;
+    border-bottom:1px solid #eee;
+}
+
+.market-item:last-child{
+    border:none;
+}
+
+.market-item strong{
+    color:#16a34a;
+}
+
+.investment-list{
+    display:grid;
+    gap:22px;
+}
+
+.investment-item{
+    display:flex;
+    gap:18px;
+    align-items:flex-start;
+}
+
+.investment-item i{
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    background:#D4AF37;
+    color:#111;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:20px;
+    flex-shrink:0;
+}
+
+.investment-item h4{
+    margin-bottom:8px;
+    color:#111;
+}
+
+.investment-item p{
+    color:#666;
+    line-height:1.8;
+}
+
+/*==================================================
+            RATE ALERT
+==================================================*/
+
+.rate-alert{
+    padding:100px 0;
+    background:#f8f8f8;
+}
+
+.alert-wrapper{
+    display:grid;
+    grid-template-columns:1fr 450px;
+    gap:45px;
+    align-items:center;
+}
+
+.alert-content .section-title{
+    margin:20px 0;
+}
+
+.alert-features{
+    margin-top:35px;
+    display:grid;
+    gap:18px;
+}
+
+.alert-feature{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.alert-feature i{
+    color:#D4AF37;
+    font-size:18px;
+}
+
+.alert-form{
+    background:#fff;
+    padding:35px;
+    border-radius:24px;
+    box-shadow:0 20px 45px rgba(0,0,0,.08);
+    border:1px solid rgba(212,175,55,.15);
+}
+
+.alert-form .form-group{
+    margin-bottom:22px;
+}
+
+.alert-form input{
+    width:100%;
+    height:55px;
+    border:1px solid #ddd;
+    border-radius:12px;
+    padding:0 18px;
+    outline:none;
+    transition:.35s;
+}
+
+.alert-form input:focus{
+    border-color:#D4AF37;
+    box-shadow:0 0 0 4px rgba(212,175,55,.10);
+}
+
+.alert-form .btn{
+    width:100%;
+}
+
+/*==================================================
+                CTA SECTION
+==================================================*/
+
+.gold-cta{
+    padding:110px 0;
+    text-align:center;
+    background:
+    linear-gradient(rgba(17,17,17,.88),rgba(17,17,17,.88)),
+    url("../images/cta-bg.jpg") center/cover;
+}
+
+.cta-content{
+    max-width:760px;
+    margin:auto;
+}
+
+.cta-content h2{
+    color:#fff;
+    font-size:48px;
+    margin-bottom:20px;
+    font-family:"Playfair Display",serif;
+}
+
+.cta-content p{
+    color:#ddd;
+    line-height:1.9;
+    margin-bottom:40px;
+}
+
+.cta-buttons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.cta-buttons .btn{
+    min-width:190px;
+}
+
+/*==================================================
+            RESPONSIVE
+==================================================*/
+
+@media(max-width:992px){
+
+    .market-grid,
+    .alert-wrapper{
+        grid-template-columns:1fr;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .market-insights,
+    .rate-alert,
+    .gold-cta{
+        padding:70px 0;
+    }
+
+    .market-card,
+    .investment-card,
+    .alert-form{
+        padding:25px;
+    }
+
+    .cta-content h2{
+        font-size:34px;
+    }
+
+    .cta-buttons{
+        flex-direction:column;
+    }
+
+    .cta-buttons .btn{
+        width:100%;
+    }
+
+}
+
+@media(max-width:576px){
+
+    .market-item{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:8px;
+    }
+
+    .investment-item{
+        flex-direction:column;
+    }
+
+    .investment-item i{
+        margin-bottom:10px;
+    }
+
+    .cta-content h2{
+        font-size:28px;
+    }
+
+}
+/* CTA Buttons */
+
+.btn-primary{
+    background:#2563eb;
+    color:#fff;
+    border:2px solid #2563eb;
+}
+
+.btn-primary:hover{
+    background:#1d4ed8;
+    border-color:#1d4ed8;
+    color:#fff;
+}
+
+.btn-outline{
+    background:transparent;
+    color:#fff;
+    border:2px solid #fff;
+}
+
+.btn-outline:hover{
+    background:#25D366;
+    border-color:#25D366;
+    color:#fff;
+}

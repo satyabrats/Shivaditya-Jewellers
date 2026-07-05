@@ -1,0 +1,999 @@
+/*==================================
+      Featured Collection
+==================================*/
+
+.featured-products{
+
+    padding:70px 0;
+
+    background:#fff;
+
+}
+
+/* Section Heading */
+
+.section-heading h2{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:36px;
+
+    color:#111;
+
+    margin-bottom:12px;
+
+}
+
+.section-heading p{
+
+    color:#777;
+
+    font-size:15px;
+
+}
+
+/* Product Grid */
+
+.product-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(5,1fr);
+
+    gap:24px;
+
+}
+
+/* Product Card */
+.product-card{
+
+    position:relative;
+
+    background:#fff;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+    max-width:280px;
+
+    margin:auto;
+
+    transition:.35s;
+
+}
+
+.product-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
+
+}
+
+/* Image */
+
+.product-card img{
+
+    width:100%;
+
+    height:200px;
+
+    object-fit:cover;
+
+    transition:.5s;
+
+}
+
+.product-card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+/* Product Content */
+
+.product-content{
+
+    padding:16px;
+
+    text-align:center;
+
+}
+
+.product-content h3{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:18px;
+
+    color:#222;
+
+    margin-bottom:10px;
+
+}
+
+.price{
+
+    color:#D4AF37;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    margin-bottom:20px;
+
+}
+
+/* Button */
+
+.btn-view{
+
+    display:inline-block;
+
+    padding:10px 22px;
+    font-size: 14px;
+
+    background:#D4AF37;
+
+    color:#111;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    border-radius:5px;
+
+    transition:.35s;
+
+}
+
+.btn-view:hover{
+
+    background:#111;
+
+    color:#fff;
+
+}
+/*==================================
+        Product Badge
+==================================*/
+
+.product-badge{
+
+    position:absolute;
+
+    top:12px;
+
+    left:12px;
+
+    background:#D4AF37;
+
+    color:#111;
+
+    padding:5px 12px;
+
+    border-radius:20px;
+
+    font-size:11px;
+
+    font-weight:600;
+
+    z-index:2;
+
+}
+/*==================================
+        Product Rating
+==================================*/
+
+.product-rating{
+
+    color:#D4AF37;
+
+    margin-bottom:12px;
+
+    font-size:14px;
+
+}
+
+.product-rating i{
+
+    margin:0 1px;
+
+}
+/*==================================
+        Category Filter
+==================================*/
+
+.category-filter{
+    border-radius:8px;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:50px;
+
+}
+
+.filter-btn{
+
+    padding:8px 20px;
+    font-size: 15px;
+
+    border:none;
+
+    background:#f2f2f2;
+
+    border-radius:30px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    font-weight:500;
+
+}
+
+.filter-btn.active,
+.filter-btn:hover{
+
+    background:#D4AF37;
+
+    color:#111;
+
+}
+/*==================================
+        Wishlist Button
+==================================*/
+
+.wishlist-btn{
+
+    position:absolute;
+
+    top:12px;
+
+    right:12px;
+
+    width:42px;
+
+    height:42px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#fff;
+
+    color:#666;
+
+    cursor:pointer;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:18px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.12);
+
+    transition:.3s;
+
+    z-index:10;
+
+}
+
+.wishlist-btn:hover{
+
+    background:#D4AF37;
+
+    color:#fff;
+
+    transform:scale(1.08);
+
+}
+
+.wishlist-btn.active{
+
+    background:#D4AF37;
+
+    color:#fff;
+
+}
+/*==================================
+        Empty Wishlist
+==================================*/
+
+.empty-wishlist{
+
+    grid-column:1/-1;
+
+    text-align:center;
+
+    padding:80px 20px;
+
+}
+
+.empty-wishlist i{
+
+    font-size:60px;
+
+    color:#D4AF37;
+
+    margin-bottom:20px;
+
+}
+
+.empty-wishlist h3{
+
+    font-family:"Playfair Display",serif;
+
+    margin-bottom:15px;
+
+}
+
+.empty-wishlist p{
+
+    color:#777;
+
+    margin-bottom:25px;
+
+}
+/*==================================
+        Product Buttons
+==================================*/
+
+.product-buttons{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:10px;
+
+}
+
+.btn-cart{
+
+    width:100%;
+
+    padding:10px;
+
+    border:none;
+
+    border-radius:5px;
+
+    background:#111;
+
+    color:#fff;
+
+    font-size:14px;
+
+    font-weight:500;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.btn-cart:hover{
+
+    background:#D4AF37;
+
+    color:#111;
+
+}
+/*==================================
+        Cart Button Active
+==================================*/
+
+.btn-cart.added{
+
+    background:#198754;
+
+    color:#fff;
+
+}
+
+.btn-cart.added:hover{
+
+    background:#157347;
+
+    color:#fff;
+
+}
+/*==================================
+            Cart Page
+==================================*/
+
+
+.cart-layout{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    gap:40px;
+
+}
+
+.cart-summary{
+
+    background:#fff;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    height:fit-content;
+
+    position:sticky;
+
+    top:100px;
+
+}
+
+.cart-summary h3{
+
+    margin-bottom:25px;
+
+    font-family:"Playfair Display",serif;
+
+}
+
+.summary-row{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-bottom:20px;
+
+    font-size:17px;
+
+    font-weight:600;
+
+}
+
+.cart-summary .btn-view,
+
+.cart-summary .btn-cart{
+
+    width:100%;
+
+    margin-top:15px;
+
+}
+/*==================================
+        Cart Item
+==================================*/
+
+.cart-item{
+
+    display:flex;
+
+    gap:25px;
+
+    background:#fff;
+
+    border-radius:15px;
+
+    padding:20px;
+
+    margin-bottom:25px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.cart-image img{
+
+    width:170px;
+
+    height:170px;
+
+    object-fit:cover;
+
+    border-radius:12px;
+
+}
+
+.cart-content{
+
+    flex:1;
+
+}
+
+.cart-content h3{
+
+    font-family:"Playfair Display",serif;
+
+    margin-bottom:10px;
+
+}
+
+.cart-content h4{
+
+    color:#D4AF37;
+
+    margin:15px 0;
+
+}
+
+.cart-actions{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    margin:18px 0;
+
+}
+
+.qty-btn{
+
+    width:36px;
+
+    height:36px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#D4AF37;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    font-weight:600;
+
+}
+
+.qty{
+
+    font-size:18px;
+
+    font-weight:600;
+
+}
+
+.subtotal{
+
+    font-weight:600;
+
+    margin:15px 0;
+
+}
+
+.remove-cart{
+
+    border:none;
+
+    background:#dc3545;
+
+    color:#fff;
+
+    padding:10px 20px;
+
+    border-radius:6px;
+
+    cursor:pointer;
+
+}
+/*==================================
+        Customer Modal
+==================================*/
+
+.customer-modal{
+
+    position:fixed;
+
+    inset:0;
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:rgba(0,0,0,.45);
+
+    backdrop-filter:blur(8px);
+
+    -webkit-backdrop-filter:blur(8px);
+
+    z-index:9999;
+
+    padding:20px;
+
+}
+
+.customer-modal.active{
+
+    display:flex;
+
+}
+
+/*==================================
+        Customer Box
+==================================*/
+
+.customer-box{
+
+    width:460px;
+
+    max-width:100%;
+
+    background:linear-gradient(145deg,#ffffff,#f8f8f8);
+
+    border-radius:22px;
+
+    padding:35px;
+
+    border:1px solid rgba(255,255,255,.8);
+
+    box-shadow:
+        0 25px 60px rgba(0,0,0,.20),
+        inset 0 1px 1px rgba(255,255,255,.9);
+
+    transform:perspective(1000px) rotateX(2deg);
+
+    animation:modalPopup .35s ease;
+
+    transition:.35s;
+
+}
+
+.customer-box:hover{
+
+    transform:
+        perspective(1000px)
+        rotateX(0deg)
+        translateY(-4px);
+
+}
+
+/*==================================
+        Animation
+==================================*/
+
+@keyframes modalPopup{
+
+    from{
+
+        opacity:0;
+
+        transform:
+            scale(.88)
+            translateY(25px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+            scale(1)
+            translateY(0);
+
+    }
+
+}
+
+/*==================================
+        Heading
+==================================*/
+
+.customer-box h2{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:30px;
+
+    color:#222;
+
+    margin-bottom:10px;
+
+}
+
+.customer-box h2 i{
+
+    color:#D4AF37;
+
+    margin-right:8px;
+
+}
+
+.customer-box p{
+
+    color:#777;
+
+    line-height:1.6;
+
+    margin-bottom:25px;
+
+}
+
+/*==================================
+        Form Fields
+==================================*/
+
+.customer-box input,
+.customer-box textarea{
+
+    width:100%;
+
+    padding:14px 18px;
+
+    margin-bottom:18px;
+
+    border:1px solid #e6e6e6;
+
+    border-radius:12px;
+
+    background:#fff;
+
+    font-size:15px;
+
+    transition:.3s;
+
+    outline:none;
+
+    box-shadow:
+        inset 0 2px 6px rgba(0,0,0,.05);
+
+}
+
+.customer-box textarea{
+
+    height:100px;
+
+    resize:none;
+
+}
+
+.customer-box input::placeholder,
+.customer-box textarea::placeholder{
+
+    color:#999;
+
+}
+
+.customer-box input:focus,
+.customer-box textarea:focus{
+
+    border-color:#D4AF37;
+
+    box-shadow:
+        0 0 0 4px rgba(212,175,55,.18);
+
+}
+
+/*==================================
+        Buttons
+==================================*/
+
+.customer-buttons{
+
+    display:flex;
+
+    gap:15px;
+
+    margin-top:10px;
+
+}
+
+/* Cancel */
+
+.customer-buttons .btn-view{
+
+    flex:1;
+
+    padding:14px;
+
+    border-radius:12px;
+
+    background:#f3f3f3;
+
+    color:#222;
+
+    border:none;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.customer-buttons .btn-view:hover{
+
+    background:#111;
+
+    color:#fff;
+
+}
+
+/* WhatsApp */
+
+.btn-whatsapp{
+
+    flex:1;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:linear-gradient(135deg,#25D366,#1da851);
+
+    color:#fff;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+    box-shadow:
+        0 12px 25px rgba(37,211,102,.35);
+
+}
+
+.btn-whatsapp:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+        0 18px 35px rgba(37,211,102,.45);
+
+}
+
+.btn-whatsapp:active{
+
+    transform:scale(.97);
+
+}
+
+/*==================================
+        Responsive
+==================================*/
+
+@media(max-width:576px){
+
+    .customer-box{
+
+        padding:25px;
+
+    }
+
+    .customer-buttons{
+
+        flex-direction:column;
+
+    }
+
+}
+/*==================================
+        Product Responsive
+==================================*/
+
+@media (max-width:992px){
+
+    .product-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+        gap:18px;
+
+    }
+
+}
+
+@media (max-width:576px){
+
+    .product-grid{
+
+        grid-template-columns:1fr;
+
+        gap:20px;
+
+    }
+
+    .product-card{
+
+        max-width:100%;
+
+    }
+
+}
+/*==================================
+        Cart Responsive
+==================================*/
+
+@media(max-width:992px){
+
+.cart-layout{
+
+grid-template-columns:1fr;
+
+}
+
+.cart-summary{
+
+position:static;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.cart-item{
+
+flex-direction:column;
+
+}
+
+.cart-image img{
+
+width:100%;
+
+height:250px;
+
+}
+
+.cart-actions{
+
+justify-content:center;
+
+flex-wrap:wrap;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.cart-section{
+
+padding:10px 0 60px;
+
+}
+
+.summary-row{
+
+font-size:15px;
+
+}
+
+}
+/*==================================
+    Banner Spacing Fix
+==================================*/
+
+.page-banner{
+
+    padding:100px 0 30px;
+
+}
+
